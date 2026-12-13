@@ -1,0 +1,21 @@
+# Competition data, predictions, and private intermediates
+*.csv
+*.pkl
+*.pickle
+*.jsonl
+*.gguf
+*.log
+.avito-work/
+data/
+answers/
+output/
+
+# Python environments and IDE files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env

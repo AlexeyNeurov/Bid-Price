@@ -1,0 +1,14 @@
+{
+  "data_sha256": {
+    "train.csv": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70",
+    "val.csv": "19d424038a373db9539ddcbbd61371c309a034bc66d46dbd2610403ff60823e6",
+    "test.csv": "65e360217585efa520e1ac7959b6d2a3fab107ea40c38950f76c11f5089b3d4c"
+  },
+  "release_sha256": "1b1791832c9253517ed86c3f0296f7ac07f1bd2265dfaea1b589b010b8c46842",
+  "answer_rows": 3349,
+  "candidate_counts": {
+    "val": 7288,
+    "test": 7259,
+    "holdout": 8336
+  }
+}
